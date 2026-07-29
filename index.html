@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EquiLink - Expert Horse Coaching From Your Own Barn</title>
+    <!-- Tailwind CSS for utility styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sand: '#FAF7F2',
+                        saddle: '#7A4B2A',
+                        saddledark: '#4A2D18',
+                        turquoise: '#20B2AA',
+                        turquoisedark: '#147A75',
+                        turquoiselight: '#E0F7F6',
+                        chocolatetext: '#2D2621'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FAF7F2;
+            color: #2D2621;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            overflow-x: hidden;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col justify-between">
+
+    <!-- Header Navigation -->
+    <header class="w-full bg-saddledark text-white py-4 px-6 shadow-md">
+        <div class="max-w-4xl mx-auto flex justify-center sm:justify-start items-center">
+            <div class="flex items-center gap-2">
+                <span class="text-2xl">🐴</span>
+                <span class="font-bold text-xl tracking-tight text-turquoise">EquiLink</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 py-8 space-y-16">
+
+        <!-- SECTION 1: Headline & How It Works -->
+        <section class="text-center py-6 space-y-4">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-saddledark leading-tight">
+                EquiLink helps rural horse owners get expert training feedback without driving hours to find a reputable instructor.
+            </h1>
+            <p class="text-lg sm:text-xl text-saddle font-medium max-w-2xl mx-auto">
+                Upload a video of your ride on your phone, and a real pro sends back a 3-step action plan in 3 to 4 business days.
+            </p>
+            <div class="pt-2">
+                <a href="#signup" class="inline-block w-full sm:w-auto bg-turquoise hover:bg-turquoisedark text-white font-extrabold text-xl py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5">
+                    Submit Your Video Now - $25
+                </a>
+            </div>
+            <div class="mt-6 rounded-2xl overflow-hidden shadow-md max-w-2xl mx-auto bg-amber-100">
+                <!-- Save your local Western horse photo as 'western-horse.jpg' in the same folder as index.html -->
+                <img src="western-horse.jpg" 
+                     alt="Western rider and horse training outdoors on warm sunny ranch" 
+                     class="w-full h-64 sm:h-80 object-cover object-center"
+                     onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=1000&q=80';" />
+            </div>
+        </section>
+
+        <!-- SECTION 2: The Problem & What It Costs Right Now -->
+        <section class="bg-white border border-amber-200 rounded-2xl p-6 sm:p-8 shadow-sm space-y-4">
+            <div class="inline-block bg-amber-100 text-saddledark font-bold text-xs uppercase tracking-wider px-3 py-1 rounded-full">
+                The Real Problem
+            </div>
+            <blockquote class="text-xl sm:text-2xl font-serif italic text-saddledark border-l-4 border-saddle pl-4 py-1">
+                "My horse plants his front feet at the bottom of the trailer ramp and refuses to move, and the nearest Western trainer is two hours away."
+            </blockquote>
+            <p class="text-base sm:text-lg text-gray-700 leading-relaxed pt-2">
+                Right now, this costs you wasted weekends at the barn, dangerous loading attempts, and the constant fear of getting hurt on a horse you love but cannot manage.
+            </p>
+        </section>
+
+        <!-- SECTION 3: How It Works, Pricing & Guarantee -->
+        <section class="space-y-8">
+            <div class="text-center space-y-2">
+                <h2 class="text-2xl sm:text-3xl font-bold text-saddledark">How EquiLink Works</h2>
+                <p class="text-gray-600">Simple, honest coaching in 4 steps.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm space-y-2">
+                    <span class="text-turquoise font-black text-2xl">01</span>
+                    <h3 class="font-bold text-saddledark text-lg">Record Video</h3>
+                    <p class="text-sm text-gray-600">Take a short video on your phone showing the specific riding or behavior issue.</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm space-y-2">
+                    <span class="text-turquoise font-black text-2xl">02</span>
+                    <h3 class="font-bold text-saddledark text-lg">Upload Details</h3>
+                    <p class="text-sm text-gray-600">Tell us what you want to teach your horse or what keeps going wrong.</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm space-y-2">
+                    <span class="text-turquoise font-black text-2xl">03</span>
+                    <h3 class="font-bold text-saddledark text-lg">Get Action Plan</h3>
+                    <p class="text-sm text-gray-600">A professional trainer sends back 3 clear steps within 3 to 4 business days.</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm space-y-2">
+                    <span class="text-turquoise font-black text-2xl">04</span>
+                    <h3 class="font-bold text-saddledark text-lg">Practice & Progress</h3>
+                    <p class="text-sm text-gray-600">Use the exact steps in your arena, or book a live Zoom lesson for extra support.</p>
+                </div>
+            </div>
+
+            <!-- Pricing Box -->
+            <div class="bg-turquoiselight border-2 border-turquoise rounded-2xl p-6 sm:p-8 space-y-6">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-turquoise/30 pb-6">
+                    <div>
+                        <h3 class="text-2xl font-bold text-turquoisedark">Standard Video Review</h3>
+                        <p class="text-gray-700 text-sm">Full video breakdown & custom 3-step action plan</p>
+                    </div>
+                    <div class="text-3xl font-black text-turquoisedark">
+                        $25 <span class="text-xs font-normal text-gray-600">/ submission</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                    <div>
+                        <h3 class="text-xl font-bold text-saddledark">Pro Review + Live Zoom</h3>
+                        <p class="text-gray-700 text-sm">Includes video review plus a 30-minute 1-on-1 Zoom coaching session</p>
+                    </div>
+                    <div class="text-2xl font-bold text-saddledark">
+                        $75 <span class="text-xs font-normal text-gray-600">/ session</span>
+                    </div>
+                </div>
+
+                <!-- Founder Guarantee -->
+                <div class="bg-white p-5 rounded-xl border border-turquoise/40 space-y-2">
+                    <h4 class="font-bold text-saddledark flex items-center gap-2">
+                        <span>🛡️</span> Founder Guarantee
+                    </h4>
+                    <p class="text-sm text-gray-700 leading-relaxed">
+                        If you do not receive at least three clear training steps back from a pro within 4 business days, I will step in and review your video with you myself.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: Proof -->
+        <section class="bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm space-y-3">
+            <div class="inline-block bg-saddle/10 text-saddle font-bold text-xs uppercase tracking-wider px-3 py-1 rounded-full">
+                Real Foundation
+            </div>
+            <h2 class="text-xl font-bold text-saddledark">Built for Real Country Riders</h2>
+            <p class="text-gray-700 text-base leading-relaxed">
+                EquiLink was built this month after speaking directly with rural horse owners across three states who drive over 2 hours each way just for a single 45-minute riding lesson.
+            </p>
+        </section>
+
+        <!-- SECTION 5: Questions You Might Have -->
+        <section class="space-y-6">
+            <h2 class="text-2xl font-bold text-saddledark text-center">Questions You Might Have</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm space-y-2">
+                    <h3 class="font-bold text-saddledark text-lg">"Will a trainer looking at a video actually fix my horse?"</h3>
+                    <p class="text-sm text-gray-700 leading-relaxed">
+                        Yes. Experienced trainers spot balance, rein pressure, timing, and posture mistakes in seconds on video that you miss while sitting in the saddle.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm space-y-2">
+                    <h3 class="font-bold text-saddledark text-lg">"How long or clear does my phone video need to be?"</h3>
+                    <p class="text-sm text-gray-700 leading-relaxed">
+                        A simple 1 to 3-minute phone clip is all we need. As long as the video shows you and your horse working through the issue, our pros can break it down.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm space-y-2">
+                    <h3 class="font-bold text-saddledark text-lg">"What if my horse's problem happens on the trail or ground?"</h3>
+                    <p class="text-sm text-gray-700 leading-relaxed">
+                        We review ground behavior, trailer loading, barn manners, and trail habits—not just arena riding. If you can film it, our trainers can help.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm space-y-2">
+                    <h3 class="font-bold text-saddledark text-lg">"How does the Live Zoom option work?"</h3>
+                    <p class="text-sm text-gray-700 leading-relaxed">
+                        If you choose the Pro Review + Zoom option, you get your 3-step action plan plus a 30-minute 1-on-1 call with a trainer to talk through every step.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: Sign-Up Section with Embedded Google Form -->
+        <section id="signup" class="bg-saddledark text-white rounded-3xl p-6 sm:p-12 text-center space-y-6 shadow-xl">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-turquoise">
+                Ready to Fix Your Horse Problem This Week?
+            </h2>
+            <p class="text-gray-200 text-base sm:text-lg max-w-xl mx-auto">
+                Ready to get expert training feedback for your horse? Get in touch with us to start your custom video review.
+            </p>
+            <div class="pt-2">
+                <!-- Main CTA Button that smooth scrolls down to the embedded form -->
+                <a href="#form-container" id="main-cta-button" class="inline-block w-full sm:w-auto bg-turquoise hover:bg-turquoisedark text-white font-extrabold text-xl py-5 px-10 rounded-2xl shadow-2xl transition transform hover:scale-105">
+                    Get in touch
+                </a>
+            </div>
+
+            <!-- Embedded Google Form Container -->
+            <div id="form-container" class="pt-6 w-full max-w-2xl mx-auto overflow-hidden">
+                <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdmMvnbJrMJD_BlWgvvAGLHccp4O7_HD_NfxlLXG984HTjDxQ/viewform?embedded=true" 
+                        class="w-full h-[960px] sm:h-[920px] rounded-xl bg-white border-0 shadow-lg" 
+                        frameborder="0" 
+                        marginheight="0" 
+                        marginwidth="0">Loading…</iframe>
+            </div>
+
+            <p class="text-xs sm:text-sm text-amber-200/90 max-w-md mx-auto">
+                Submit your video details in the form above, and we will answer within 3 to 4 business days.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full text-center py-6 text-xs text-gray-500 border-t border-gray-200 mt-12">
+        <p>&copy; EquiLink. Built for horse owners everywhere.</p>
+    </footer>
+
+</body>
+</html>
